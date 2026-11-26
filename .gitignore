@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+# Large / regenerable files
+project05_customer_churn/data/
+project07_movie_recommender/data/
+project10_fraud_detection/data/
+*/models/*.joblib
+.env

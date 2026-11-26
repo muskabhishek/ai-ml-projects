@@ -1,0 +1,39 @@
+# All projects (Python 3.12). Install:  pip install -r requirements.txt
+# Project 8 needs PyTorch (CPU):  pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# Core data / ML
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+requests
+
+# Projects 2, 10 - APIs
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+httpx
+pytest
+
+# Projects 5, 10 - boosting, explainability, imbalance
+xgboost
+shap
+imbalanced-learn
+
+# Project 6 - forecasting dashboard
+prophet
+plotly
+streamlit
+
+# Project 8 - transformers
+transformers
+gradio
+
+# Project 9 - AI agent (Ollama must be installed separately: https://ollama.com)
+langgraph
+langchain-core
+langchain-ollama
+ddgs

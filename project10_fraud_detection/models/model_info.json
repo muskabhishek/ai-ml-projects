@@ -1,0 +1,42 @@
+{
+  "model": "XGBoost",
+  "threshold": 0.5,
+  "features": [
+    "amount",
+    "hour",
+    "distance_from_home_km",
+    "distance_from_last_txn_km",
+    "ratio_to_median_purchase",
+    "repeat_retailer",
+    "used_chip",
+    "used_pin",
+    "online_order",
+    "merchant_category"
+  ],
+  "test_metrics": {
+    "pr_auc": 0.6441,
+    "precision": 0.7819,
+    "recall": 0.4864,
+    "f1": 0.5998
+  },
+  "all_results": {
+    "XGBoost": {
+      "pr_auc": 0.6441,
+      "precision": 0.7819,
+      "recall": 0.4864,
+      "f1": 0.5998
+    },
+    "SMOTE + XGBoost": {
+      "pr_auc": 0.6339,
+      "precision": 0.6379,
+      "recall": 0.5736,
+      "f1": 0.6041
+    },
+    "Isolation Forest": {
+      "pr_auc": 0.3344,
+      "precision": 0.37,
+      "recall": 0.3585,
+      "f1": 0.3642
+    }
+  }
+}

@@ -1,0 +1,13 @@
+review,sentiment,confidence,positive,neutral,negative
+"Absolutely love this phone, the battery lasts two full days!",positive,0.989,0.989,0.007,0.004
+Worst purchase ever. The screen cracked within a week.,negative,0.956,0.007,0.037,0.956
+"Delivery was on time. Product is okay, nothing special.",positive,0.886,0.886,0.102,0.012
+Camera quality is amazing but the phone heats up while gaming.,positive,0.941,0.941,0.049,0.011
+Customer support never replied to my emails. Very disappointed.,negative,0.934,0.006,0.06,0.934
+"Good value for money, would recommend to friends.",positive,0.966,0.966,0.029,0.005
+The package arrived yesterday.,neutral,0.529,0.466,0.529,0.005
+Sound quality is crisp and the bass is deep. Superb headphones!,positive,0.978,0.978,0.016,0.006
+"Stopped working after 3 days, asked for a refund.",negative,0.724,0.012,0.264,0.724
+"Not bad, but I expected better build quality for this price.",neutral,0.472,0.394,0.472,0.135
+"Fast charging works great, very happy with it.",positive,0.987,0.987,0.009,0.003
+The size is as described.,neutral,0.862,0.103,0.862,0.036
